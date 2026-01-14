@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+.lato-thin {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.body-width{
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+/* sherd styles */
+.btn{
+    background-color: #E55473;
+    padding: 20px 43px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+}
+
+.display-flex{
+    display: flex;
+}
+
+.description{
+    font-weight: 400;
+    font-size: 1.5rem;
+    line-height: 30px;
+    color: #272727;
+    margin: 24px 0 32px;
+}
+
+
+
+/* header section */
+header{
+    background-color:rgba(229, 84, 115, 0.1);
+
+}
+/* navbar related styles */
+
+/* banner related styles */
+.banner{
+    align-items: center;
+}
+
+.banner-title{
+    font-size: 80px;
+    font-weight: 800;
+}
+
+.banner img{
+    width: 100%;
+}
+
+
+/* media query section of other devices */
+@media screen and (max-width: 576px) {
+    .banner{
+        flex-direction: column;
+    }
+    .banner-title{
+        font-size: 2rem;
+    }
+}
